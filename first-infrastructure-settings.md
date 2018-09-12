@@ -8,6 +8,10 @@
 
 [参考](https://github.com/nakabonne/dotfiles-ubuntu)
 
+## remote push
+
+コードをこのリポジトリにpushする
+
 ## restart script
 
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/restart.sh)をいい感じに問題に合わせる
