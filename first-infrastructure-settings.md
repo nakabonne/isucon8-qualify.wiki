@@ -1,0 +1,38 @@
+基本[この](https://zin-gonic.slack.com/archives/CBLSX6GKV/p1531123208000111)通りに行う
+
+## 公開鍵登録
+
+[参考](https://qiita.com/suthio/items/2760e4cff0e185fe2db9)
+
+## dotfilesをclone
+
+[参考](https://github.com/nakabonne/dotfiles-ubuntu)
+
+## restart script
+
+[これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/restart.sh)をいい感じに問題に合わせる
+
+## alp install
+
+Ubuntuなら[これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/alp_install.sh)。CentOSなら以下
+
+```sh
+sudo yum install unzip
+sudo yum install wget
+wget https://github.com/tkuchiki/alp/releases/download/v0.3.1/alp_linux_amd64.zip
+unzip alp_linux_amd64.zip
+sudo mv alp /usr/local/bin/alp
+sudo chown isucon /usr/local/bin/alp
+```
+
+## LogFormatをltsvに
+
+[これ](https://github.com/nakabonne/isucon7-qualify/commit/e3ec560ae2676272c9ee66fe65808c3e8ec81b08)をコピペ
+
+## ログローテートスクリプト追加
+
+[これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/rotate_alplog.sh)をコピペ
+
+## スロークエリログ仕込む
+
+[これ](https://github.com/nakabonne/isucon7-qualify/blob/master/Makefile#L21)を参考にする。スロークエリログファイル名だけは変更
