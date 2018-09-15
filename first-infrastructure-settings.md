@@ -2,6 +2,8 @@
 
 ## 公開鍵登録
 
+done: - [ ]
+
 [参考](https://qiita.com/suthio/items/2760e4cff0e185fe2db9)
 
 ## dotfilesをclone
@@ -11,6 +13,12 @@
 ## remote push
 
 コードをこのリポジトリにpushする
+
+## とりあえず実行
+
+- htopインストール
+- go走らせる
+- ベンチ実行
 
 ## restart script
 
