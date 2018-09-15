@@ -41,6 +41,15 @@ sudo chown isucon /usr/local/bin/alp
 
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/Makefile#L21)を参考にする。スロークエリログファイル名だけは変更
 
+## 自動起動設定
+
+再起動に備えて設定する
+
+```
+systemctl enable Goのサービス名.service
+systemctl disable 最初に起動してるサービス名.service
+```
+
 ## pprof仕込む（任意）
 
 [これ](https://github.com/nakabonne/isucon7-qualify/commit/2b8f8d89a028dedc7bb30f1c34d4ddf4e358cabd)をコピペ
