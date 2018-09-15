@@ -2,7 +2,7 @@
 
 ## 公開鍵登録
 
-- []
+- [ ]
 
 [参考](https://qiita.com/suthio/items/2760e4cff0e185fe2db9)
 
