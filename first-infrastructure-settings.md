@@ -2,30 +2,39 @@
 
 ## 公開鍵登録
 
-- [ ]
+- [ ] DONE
+
 
 [参考](https://qiita.com/suthio/items/2760e4cff0e185fe2db9)
 
 ## dotfilesをclone
 
+- [ ] DONE
+
 [参考](https://github.com/nakabonne/dotfiles-ubuntu)
 
 ## remote push
+
+- [ ] DONE
 
 コードをこのリポジトリにpushする
 
 ## とりあえず実行
 
-- htopインストール
-- go走らせる
-- htop実行
-- ベンチ実行
+- [ ] htopインストール
+- [ ] goプログラム実行
+- [ ] htop実行
+- [ ] ベンチ実行
 
 ## restart script
+
+- [ ] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/restart.sh)をいい感じに問題に合わせる
 
 ## alp install
+
+- [ ] DONE
 
 Ubuntuなら[これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/alp_install.sh)。CentOSなら以下
 
@@ -40,17 +49,25 @@ sudo chown isucon /usr/local/bin/alp
 
 ## LogFormatをltsvに
 
+- [ ] DONE
+
 [これ](https://github.com/nakabonne/isucon7-qualify/commit/e3ec560ae2676272c9ee66fe65808c3e8ec81b08)をコピペ
 
 ## ログローテートスクリプト追加
+
+- [ ] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/rotate_alplog.sh)をコピペ
 
 ## スロークエリログ仕込む
 
+- [ ] DONE
+
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/Makefile#L21)を参考にする。スロークエリログファイル名だけは変更
 
 ## 自動起動設定
+
+- [ ] DONE
 
 再起動に備えて設定する
 
@@ -60,5 +77,7 @@ systemctl disable 最初に起動してるサービス名.service
 ```
 
 ## pprof仕込む（任意）
+
+- [ ] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/commit/2b8f8d89a028dedc7bb30f1c34d4ddf4e358cabd)をコピペ
