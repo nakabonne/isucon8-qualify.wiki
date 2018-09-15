@@ -18,6 +18,7 @@
 
 - htopインストール
 - go走らせる
+- htop実行
 - ベンチ実行
 
 ## restart script
