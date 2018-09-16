@@ -28,7 +28,7 @@
 
 ## restart script
 
-- [] DONE
+- [x] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/restart.sh)をいい感じに問題に合わせる
 
