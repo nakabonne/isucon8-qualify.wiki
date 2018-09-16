@@ -2,33 +2,33 @@
 
 ## 公開鍵登録
 
-- [ ] DONE
+- [x] DONE
 
 
 [参考](https://qiita.com/suthio/items/2760e4cff0e185fe2db9)
 
 ## dotfilesをclone
 
-- [ ] DONE
+- [x] DONE
 
 [参考](https://github.com/nakabonne/dotfiles-ubuntu)
 
 ## remote push
 
-- [ ] DONE
+- [x] DONE
 
 コードをこのリポジトリにpushする
 
 ## とりあえず実行
 
-- [ ] htopインストール
-- [ ] goプログラム実行
-- [ ] htop実行
-- [ ] ベンチ実行
+- [x] htopインストール
+- [x] goプログラム実行
+- [x] htop実行
+- [x] ベンチ実行
 
 ## restart script
 
-- [ ] DONE
+- [] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/restart.sh)をいい感じに問題に合わせる
 
