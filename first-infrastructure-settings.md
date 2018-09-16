@@ -67,7 +67,7 @@ sudo chown isucon /usr/local/bin/alp
 
 ## 自動起動設定
 
-- [ ] DONE
+- [x] DONE
 
 再起動に備えて設定する
 
@@ -78,6 +78,6 @@ systemctl disable 最初に起動してるサービス名.service
 
 ## pprof仕込む（任意）
 
-- [ ] DONE
+- [x] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/commit/2b8f8d89a028dedc7bb30f1c34d4ddf4e358cabd)をコピペ
