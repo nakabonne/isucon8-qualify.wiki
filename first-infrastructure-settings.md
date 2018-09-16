@@ -34,7 +34,7 @@
 
 ## alp install
 
-- [ ] DONE
+- [x] DONE
 
 Ubuntuなら[これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/alp_install.sh)。CentOSなら以下
 
@@ -49,19 +49,19 @@ sudo chown isucon /usr/local/bin/alp
 
 ## LogFormatをltsvに
 
-- [ ] DONE
+- [x] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/commit/e3ec560ae2676272c9ee66fe65808c3e8ec81b08)をコピペ
 
 ## ログローテートスクリプト追加
 
-- [ ] DONE
+- [x] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/scripts/rotate_alplog.sh)をコピペ
 
 ## スロークエリログ仕込む
 
-- [ ] DONE
+- [x] DONE
 
 [これ](https://github.com/nakabonne/isucon7-qualify/blob/master/Makefile#L21)を参考にする。スロークエリログファイル名だけは変更
 
