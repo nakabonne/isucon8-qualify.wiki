@@ -1,9 +1,8 @@
 ```
-カレントブランチが違うものだった場合のみ行う
+デバッグしたいブランチにchenge
 $ git fetch
 $ git checkout -b {YOUR_BRANCH} origin/{YOUR_BRANCH}
 
-ビルドから起動
 $ make restart
 
 $ make bench
